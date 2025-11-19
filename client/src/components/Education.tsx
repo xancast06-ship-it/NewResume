@@ -28,17 +28,26 @@ export default function Education({
       <div className="container mx-auto px-6 max-w-5xl">
         <div className="flex items-center gap-3 mb-8">
           <GraduationCap className="w-8 h-8 text-primary" />
-          <h2 className="text-3xl md:text-4xl font-bold" data-testid="heading-education">
+          <h2
+            className="text-3xl md:text-4xl font-bold"
+            data-testid="heading-education"
+          >
             Education
           </h2>
         </div>
 
         <Card>
           <CardHeader>
-            <CardTitle className="text-2xl md:text-3xl" data-testid="text-degree">
+            <CardTitle
+              className="text-2xl md:text-3xl"
+              data-testid="text-degree"
+            >
               {degree}
             </CardTitle>
-            <p className="text-lg text-muted-foreground" data-testid="text-school">
+            <p
+              className="text-lg text-muted-foreground"
+              data-testid="text-school"
+            >
               {school}, {location}
             </p>
             <div className="flex flex-wrap items-center gap-3 pt-2">
@@ -49,7 +58,11 @@ export default function Education({
                 GPA: {gpa}
               </Badge>
               {honors.map((honor, index) => (
-                <Badge key={index} className="bg-primary/10 text-primary" data-testid={`badge-honor-${index}`}>
+                <Badge
+                  key={index}
+                  className="bg-primary/10 text-primary"
+                  data-testid={`badge-honor-${index}`}
+                >
                   {honor}
                 </Badge>
               ))}
@@ -57,12 +70,19 @@ export default function Education({
           </CardHeader>
           <CardContent className="space-y-6">
             <div>
-              <h3 className="text-lg font-semibold mb-3" data-testid="heading-relevant-courses">
+              <h3
+                className="text-lg font-semibold mb-3"
+                data-testid="heading-relevant-courses"
+              >
                 Relevant Coursework
               </h3>
               <div className="flex flex-wrap gap-2">
                 {relevantCourses.map((course, index) => (
-                  <Badge key={index} variant="outline" data-testid={`badge-course-${index}`}>
+                  <Badge
+                    key={index}
+                    variant="outline"
+                    data-testid={`badge-course-${index}`}
+                  >
                     {course}
                   </Badge>
                 ))}
@@ -70,12 +90,20 @@ export default function Education({
             </div>
 
             <div>
-              <h3 className="text-lg font-semibold mb-3" data-testid="heading-future-courses">
+              <h3
+                className="text-lg font-semibold mb-3"
+                data-testid="heading-future-courses"
+              >
                 Future Coursework
               </h3>
               <div className="flex flex-wrap gap-2">
                 {futureCourses.map((course, index) => (
-                  <Badge key={index} variant="outline" className="opacity-70" data-testid={`badge-future-${index}`}>
+                  <Badge
+                    key={index}
+                    variant="outline"
+                    className="opacity-70"
+                    data-testid={`badge-future-${index}`}
+                  >
                     {course}
                   </Badge>
                 ))}
